@@ -1,0 +1,40 @@
+/* Általános stílusok */
+body {
+    font-family: Arial, sans-serif; /* Betűtípus */
+    color: #E1FF00; /* Szöveg színe */
+    background-image: url('background.png'); /* Háttérkép beállítása */
+    background-size: contain; /* A háttérkép kitölti a képernyőt */
+    background-position: center; /* Kép középre igazítása */
+	background-repeat: no-repeat;
+	background-color: #2DAAE3;  /* Áttetsző háttér */
+    height: 100vh; /* Magasság beállítása */
+    margin: 0; /* Margin eltávolítása */
+	display: flex;  /* Aktiváljuk a flexboxot */
+    flex-direction: column;  /* Fentről lefelé rendezzük a tartalmat */
+    justify-content: center;  /* Középre igazítjuk függőlegesen */
+    align-items: over;  /* Középre igazítjuk vízszintesen */
+    text-align: center;  /* A szövegeket középre igazítjuk */
+}
+
+h1 {
+    font-size: 3em;
+    line-height: 3.4;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.6;
+    margin-top: 21px;
+}
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    position: fixed;
+    bottom: 10px;
+    width: 100%;
+}
